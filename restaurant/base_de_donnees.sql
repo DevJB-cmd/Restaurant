@@ -1,0 +1,8 @@
+CREATE DATABASE restauration;
+USE restauration;
+
+CREATE TABLE taches (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nom VARCHAR(255) NOT NULL,
+  date_creation TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
